@@ -42,7 +42,7 @@
     "@types/papaparse": "^5.2.5",
     "@types/react": "~17.0.3",
     "@types/react-date-range": "^1.1.4",
-    "@types/react-document-title": "^2.0.4",
+    "@types/react-document-title": "^2.0.10",
     "@types/react-dom": "~17.0.3",
     "@types/react-mentions": "4.1.0",
     "@types/react-router": "^3.0.22",
